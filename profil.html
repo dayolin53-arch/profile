@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Portfolio</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: white;
+    color: brown;
+    text-align: center;
+}
+
+.nav button {
+    margin: 5px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+/* Removed white box styles */
+.section {
+    display: none;
+}
+</style>
+
+<script>
+function show(id) {
+    let s = document.getElementsByClassName("section");
+    for (let i = 0; i < s.length; i++) {
+        s[i].style.display = "none";
+    }
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</head>
+
+<body onload="show('profile')">
+
+<h1>Dayolin.A</h1>
+<p>B.Sc AI & ML Student</p>
+
+<div class="nav">
+    <button onclick="show('profile')">Profile</button>
+    <button onclick="show('skills')">Skills</button>
+    <button onclick="show('education')">Education</button>
+    <button onclick="show('contact')">Contact</button>
+</div>
+
+<div id="profile" class="section">
+    <h3>Profile</h3>
+    <p>Name: Dayolin</p>
+    <p<Age:18
+    <p>Course: AI & ML</p>
+    <p>Location:Monday market
+    <p>University:NICHE
+    
+</div>
+
+<div id="skills" class="section">
+    <h3>Skills</h3>
+    <p>HTML, Python, Java</p>
+</div>
+
+<div id="education" class="section">
+    <h3>Education</h3>
+    <p>B.Sc AI & ML (2025 - 2028)</p>
+    <p>School :LMS School Neyyoor (comple)</p>
+</div>
+
+<div id="contact" class="section">
+    <h3>Contact</h3>
+    <p>Email: dayolin53@gmail.com</p>
+    <p>Phone: 7418018823</p>
+</div>
+
+</body>
+</html>
